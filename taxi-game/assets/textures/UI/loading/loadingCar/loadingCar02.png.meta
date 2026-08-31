@@ -1,11 +1,11 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "33fa6394-37e5-4da8-b1ae-7eee42bd9ca6",
   "files": [
-    ".png",
-    ".json"
+    ".json",
+    ".png"
   ],
   "subMetas": {
     "6c48a": {
@@ -14,7 +14,7 @@
       "displayName": "loadingCar02",
       "id": "6c48a",
       "name": "texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -29,11 +29,12 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "33fa6394-37e5-4da8-b1ae-7eee42bd9ca6"
+        "imageUuidOrDatabaseUri": "33fa6394-37e5-4da8-b1ae-7eee42bd9ca6",
+        "visible": false
       }
     },
     "f9941": {
-      "ver": "1.0.9",
+      "ver": "1.0.12",
       "importer": "sprite-frame",
       "uuid": "33fa6394-37e5-4da8-b1ae-7eee42bd9ca6@f9941",
       "imported": true,
@@ -67,7 +68,65 @@
         "isUuid": true,
         "imageUuidOrDatabaseUri": "33fa6394-37e5-4da8-b1ae-7eee42bd9ca6@6c48a",
         "atlasUuid": "",
-        "packable": true
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -16.5,
+            -16.5,
+            0,
+            16.5,
+            -16.5,
+            0,
+            -16.5,
+            16.5,
+            0,
+            16.5,
+            16.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            0,
+            33,
+            33,
+            33,
+            0,
+            0,
+            33,
+            0
+          ],
+          "nuv": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "minPos": [
+            -16.5,
+            -16.5,
+            0
+          ],
+          "maxPos": [
+            16.5,
+            16.5,
+            0
+          ]
+        }
       },
       "displayName": "loadingCar02",
       "id": "f9941",
@@ -76,7 +135,8 @@
   },
   "userData": {
     "type": "sprite-frame",
-    "redirect": "33fa6394-37e5-4da8-b1ae-7eee42bd9ca6@f9941",
-    "hasAlpha": true
+    "redirect": "33fa6394-37e5-4da8-b1ae-7eee42bd9ca6@6c48a",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

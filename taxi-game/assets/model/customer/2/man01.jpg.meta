@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "22721897-198d-47d6-acf7-52c48663bd25",
@@ -9,7 +9,7 @@
   ],
   "subMetas": {
     "6c48a": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "22721897-198d-47d6-acf7-52c48663bd25@6c48a",
       "imported": true,
@@ -26,7 +26,8 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "22721897-198d-47d6-acf7-52c48663bd25"
+        "imageUuidOrDatabaseUri": "22721897-198d-47d6-acf7-52c48663bd25",
+        "visible": false
       },
       "displayName": "man01",
       "id": "6c48a",
@@ -36,6 +37,7 @@
   "userData": {
     "type": "texture",
     "redirect": "22721897-198d-47d6-acf7-52c48663bd25@6c48a",
-    "hasAlpha": false
+    "hasAlpha": false,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

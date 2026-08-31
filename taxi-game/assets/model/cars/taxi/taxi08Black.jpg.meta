@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "e9305b0a-8980-45bf-bd42-0515571c1079",
@@ -9,7 +9,7 @@
   ],
   "subMetas": {
     "6c48a": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "e9305b0a-8980-45bf-bd42-0515571c1079@6c48a",
       "imported": true,
@@ -26,7 +26,8 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "e9305b0a-8980-45bf-bd42-0515571c1079"
+        "imageUuidOrDatabaseUri": "e9305b0a-8980-45bf-bd42-0515571c1079",
+        "visible": false
       },
       "displayName": "taxi08Black",
       "id": "6c48a",
@@ -36,6 +37,7 @@
   "userData": {
     "type": "texture",
     "redirect": "e9305b0a-8980-45bf-bd42-0515571c1079@6c48a",
-    "hasAlpha": false
+    "hasAlpha": false,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

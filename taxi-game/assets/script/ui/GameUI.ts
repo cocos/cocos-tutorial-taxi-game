@@ -1,4 +1,4 @@
-import { _decorator, Component, Node, Label, Sprite, SpriteFrame, loader, Animation } from "cc";
+import { _decorator, Component, Node, Label, Sprite, SpriteFrame, resources, Animation } from "cc";
 import { RunTimeData } from "../data/GameData";
 import { CustomEventListener } from "../data/CustomEventListener";
 import { Constants } from "../data/Constants";
@@ -128,7 +128,7 @@ export class GameUI extends Component {
         this.content.string = str;
         this.talkNode.active = true;
         const path = `texture/head/head${customerID + 1}/spriteFrame`;
-        loader.loadRes(path, SpriteFrame, (err, sp)=>{
+        resources.load(path, SpriteFrame, (err, sp)=>{
             if(err){
                 return;
             }

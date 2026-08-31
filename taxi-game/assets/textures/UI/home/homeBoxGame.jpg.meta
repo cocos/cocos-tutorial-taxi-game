@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "4616f3a4-b964-4e47-ae78-e28a42383076",
@@ -14,7 +14,7 @@
       "displayName": "homeBoxGame",
       "id": "6c48a",
       "name": "texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -29,11 +29,12 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "4616f3a4-b964-4e47-ae78-e28a42383076"
+        "imageUuidOrDatabaseUri": "4616f3a4-b964-4e47-ae78-e28a42383076",
+        "visible": false
       }
     },
     "f9941": {
-      "ver": "1.0.9",
+      "ver": "1.0.12",
       "importer": "sprite-frame",
       "uuid": "4616f3a4-b964-4e47-ae78-e28a42383076@f9941",
       "imported": true,
@@ -67,7 +68,65 @@
         "isUuid": true,
         "imageUuidOrDatabaseUri": "4616f3a4-b964-4e47-ae78-e28a42383076@6c48a",
         "atlasUuid": "",
-        "packable": true
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -360,
+            -75,
+            0,
+            360,
+            -75,
+            0,
+            -360,
+            75,
+            0,
+            360,
+            75,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            0,
+            150,
+            720,
+            150,
+            0,
+            0,
+            720,
+            0
+          ],
+          "nuv": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "minPos": [
+            -360,
+            -75,
+            0
+          ],
+          "maxPos": [
+            360,
+            75,
+            0
+          ]
+        }
       },
       "displayName": "homeBoxGame",
       "id": "f9941",
@@ -76,7 +135,8 @@
   },
   "userData": {
     "type": "sprite-frame",
-    "redirect": "4616f3a4-b964-4e47-ae78-e28a42383076@f9941",
-    "hasAlpha": false
+    "redirect": "4616f3a4-b964-4e47-ae78-e28a42383076@6c48a",
+    "hasAlpha": false,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

@@ -1,5 +1,5 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "a3e7039d-7969-4e5c-b557-130b162884e4",
@@ -14,16 +14,19 @@
       "ver": "1.0.3",
       "imported": true,
       "files": [
-        ".png",
-        ".json"
+        ".json",
+        ".png"
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 1
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
       }
     },
     "8cc00": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "a3e7039d-7969-4e5c-b557-130b162884e4@8cc00",
       "imported": true,
@@ -33,14 +36,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 478
       },
       "displayName": "",
       "id": "8cc00",
       "name": "taxi04.mesh"
     },
     "4166c": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "a3e7039d-7969-4e5c-b557-130b162884e4@4166c",
       "imported": true,
@@ -50,14 +54,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 1
+        "gltfIndex": 1,
+        "triangleCount": 44
       },
       "displayName": "",
       "id": "4166c",
       "name": "tyre2.mesh"
     },
     "8c383": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "a3e7039d-7969-4e5c-b557-130b162884e4@8c383",
       "imported": true,
@@ -67,14 +72,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 2
+        "gltfIndex": 2,
+        "triangleCount": 44
       },
       "displayName": "",
       "id": "8c383",
       "name": "tyre1.mesh"
     },
     "6726b": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "a3e7039d-7969-4e5c-b557-130b162884e4@6726b",
       "imported": true,
@@ -84,14 +90,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 3
+        "gltfIndex": 3,
+        "triangleCount": 44
       },
       "displayName": "",
       "id": "6726b",
       "name": "tyre3.mesh"
     },
     "801a3": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "a3e7039d-7969-4e5c-b557-130b162884e4@801a3",
       "imported": true,
@@ -101,14 +108,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 4
+        "gltfIndex": 4,
+        "triangleCount": 44
       },
       "displayName": "",
       "id": "801a3",
       "name": "tyre4.mesh"
     },
     "14b6a": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "a3e7039d-7969-4e5c-b557-130b162884e4@14b6a",
       "imported": true,
@@ -118,7 +126,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 5
+        "gltfIndex": 5,
+        "triangleCount": 12
       },
       "displayName": "",
       "id": "14b6a",
@@ -138,7 +147,10 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       }
     },
     "36f89": {
@@ -147,7 +159,7 @@
       "displayName": "",
       "id": "36f89",
       "name": "贴图 #14.texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -171,7 +183,7 @@
       "displayName": "",
       "id": "5b61b",
       "name": "贴图 #17.texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -227,7 +239,7 @@
       "displayName": "",
       "id": "976b9",
       "name": "taxi04.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -249,7 +261,6 @@
         "uri": "a3e7039d-7969-4e5c-b557-130b162884e4@93503"
       }
     ],
-    "redirect": "a3e7039d-7969-4e5c-b557-130b162884e4@976b9",
     "assetFinder": {
       "meshes": [
         "a3e7039d-7969-4e5c-b557-130b162884e4@8cc00",
@@ -272,6 +283,28 @@
         "a3e7039d-7969-4e5c-b557-130b162884e4@976b9"
       ]
     },
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

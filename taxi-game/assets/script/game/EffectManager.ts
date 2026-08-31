@@ -1,4 +1,4 @@
-import { _decorator, Component, Node, Prefab, ParticleUtils, ParticleSystem, instantiate } from "cc";
+import { _decorator, Component, Node, Prefab, ParticleSystem, instantiate } from "cc";
 import { CustomEventListener } from "../data/CustomEventListener";
 import { Constants } from "../data/Constants";
 import { PoolManager } from "../data/PoolManager";
@@ -36,12 +36,12 @@ export class EffectManager extends Component {
         const follow = this._followTarget = args[0];
         this._currBraking = PoolManager.getNode(this.brakeTrail, this.node);
         this._currBraking.setWorldPosition(follow);
-        ParticleUtils.play(this._currBraking);
+        this._currBraking.getComponent(ParticleSystem)?.play();
     }
 
     private _endBraking() {
         const currBraking = this._currBraking!;
-        ParticleUtils.stop(currBraking);
+        currBraking.getComponent(ParticleSystem)?.stop();
         this.scheduleOnce(() => {
             PoolManager.setNode(currBraking);
         }, 2);

@@ -1,5 +1,5 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "c8068d35-9991-4d99-ab26-353428815ace",
@@ -11,7 +11,7 @@
       "displayName": "",
       "id": "87310",
       "name": "sign.texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -30,7 +30,7 @@
       }
     },
     "b8a2d": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "c8068d35-9991-4d99-ab26-353428815ace@b8a2d",
       "imported": true,
@@ -40,7 +40,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 56
       },
       "displayName": "",
       "id": "b8a2d",
@@ -60,7 +61,10 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       }
     },
     "05365": {
@@ -85,7 +89,7 @@
       "displayName": "",
       "id": "5b89f",
       "name": "sign02.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -103,7 +107,6 @@
         "uri": "c8068d35-9991-4d99-ab26-353428815ace@a86d1"
       }
     ],
-    "redirect": "c8068d35-9991-4d99-ab26-353428815ace@5b89f",
     "assetFinder": {
       "meshes": [
         "c8068d35-9991-4d99-ab26-353428815ace@b8a2d"
@@ -120,6 +123,28 @@
       ]
     },
     "dumpMaterials": false,
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

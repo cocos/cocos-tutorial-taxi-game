@@ -1,12 +1,12 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "3cdc8bc7-088b-4837-8831-9f38eeeb8c88",
   "files": [],
   "subMetas": {
     "604e5": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "name": "Box022.mesh",
       "id": "604e5",
@@ -19,7 +19,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 512
       }
     },
     "0c9c4": {
@@ -36,11 +37,14 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       }
     },
     "442db": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "name": "贴图 #4.texture",
       "id": "442db",
@@ -85,7 +89,7 @@
       "displayName": "",
       "id": "bfbd5",
       "name": "house01.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -100,7 +104,6 @@
     "normals": 0,
     "tangents": 1,
     "dumpMaterials": false,
-    "redirect": "3cdc8bc7-088b-4837-8831-9f38eeeb8c88@bfbd5",
     "assetFinder": {
       "meshes": [
         "3cdc8bc7-088b-4837-8831-9f38eeeb8c88@604e5"
@@ -122,6 +125,28 @@
         "uri": "3cdc8bc7-088b-4837-8831-9f38eeeb8c88@0c9c4"
       }
     ],
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

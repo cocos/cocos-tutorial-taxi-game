@@ -1,5 +1,5 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "dfb49ec2-7be2-4377-864b-c4f6d82cd561",
@@ -11,7 +11,7 @@
       "displayName": "",
       "id": "59171",
       "name": "tyre1-1.mesh",
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "imported": true,
       "files": [
         ".bin",
@@ -19,11 +19,12 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 3
+        "gltfIndex": 3,
+        "triangleCount": 200
       }
     },
     "f29e8": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@f29e8",
       "imported": true,
@@ -33,7 +34,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 2494
       },
       "displayName": "",
       "id": "f29e8",
@@ -45,7 +47,7 @@
       "displayName": "",
       "id": "bdfac",
       "name": "tyre2-4.mesh",
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "imported": true,
       "files": [
         ".bin",
@@ -53,7 +55,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 1
+        "gltfIndex": 1,
+        "triangleCount": 200
       }
     },
     "e5185": {
@@ -62,7 +65,7 @@
       "displayName": "",
       "id": "e5185",
       "name": "tyre3-5.mesh",
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "imported": true,
       "files": [
         ".bin",
@@ -70,11 +73,12 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 2
+        "gltfIndex": 2,
+        "triangleCount": 200
       }
     },
     "e2346": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@e2346",
       "imported": true,
@@ -84,7 +88,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 4
+        "gltfIndex": 4,
+        "triangleCount": 200
       },
       "displayName": "",
       "id": "e2346",
@@ -96,7 +101,7 @@
       "displayName": "",
       "id": "14b6a",
       "name": "light1.mesh",
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "imported": true,
       "files": [
         ".bin",
@@ -104,7 +109,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 5
+        "gltfIndex": 5,
+        "triangleCount": 14
       }
     },
     "9b25d": {
@@ -113,7 +119,7 @@
       "displayName": "",
       "id": "9b25d",
       "name": "light1-3.mesh",
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "imported": true,
       "files": [
         ".bin",
@@ -121,42 +127,69 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 6
+        "gltfIndex": 6,
+        "triangleCount": 22
       }
     },
-    "f537c": {
+    "cc384": {
       "importer": "gltf-embeded-image",
-      "uuid": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@f537c",
+      "uuid": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@cc384",
       "displayName": "",
-      "id": "f537c",
-      "name": "taxi05Green.jpg.image",
+      "id": "cc384",
+      "name": "taxi05Green.jpg-0.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
       "ver": "1.0.3",
       "imported": true,
       "files": [
         ".jpg",
         ".json"
       ],
-      "subMetas": {},
-      "userData": {
-        "gltfIndex": 0
-      }
+      "subMetas": {}
     },
-    "d9830": {
+    "9496e": {
       "importer": "gltf-embeded-image",
-      "uuid": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@d9830",
+      "uuid": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@9496e",
       "displayName": "",
-      "id": "d9830",
-      "name": "taxi05Light.png.image",
+      "id": "9496e",
+      "name": "taxi05Green.jpg-1.image",
+      "userData": {
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
       "ver": "1.0.3",
       "imported": true,
       "files": [
-        ".png",
+        ".jpg",
         ".json"
       ],
-      "subMetas": {},
+      "subMetas": {}
+    },
+    "ecbdb": {
+      "importer": "gltf-embeded-image",
+      "uuid": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@ecbdb",
+      "displayName": "",
+      "id": "ecbdb",
+      "name": "taxi05Light.png-2.image",
       "userData": {
-        "gltfIndex": 2
-      }
+        "gltfIndex": 2,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
     },
     "7c0f3": {
       "importer": "texture",
@@ -164,7 +197,7 @@
       "displayName": "",
       "id": "7c0f3",
       "name": "贴图 #19.texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -179,7 +212,7 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@f537c"
+        "imageUuidOrDatabaseUri": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@cc384"
       }
     },
     "733e8": {
@@ -188,7 +221,7 @@
       "displayName": "",
       "id": "733e8",
       "name": "taxi05Green.texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -202,12 +235,12 @@
         "mipfilter": "none",
         "premultiplyAlpha": false,
         "anisotropy": 0,
-        "isUuid": false,
-        "imageUuidOrDatabaseUri": "db://assets/model/cars/taxi/taxi05Green.jpg"
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@9496e"
       }
     },
     "a4d9b": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@a4d9b",
       "imported": true,
@@ -224,7 +257,7 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@d9830"
+        "imageUuidOrDatabaseUri": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@ecbdb"
       },
       "displayName": "",
       "id": "a4d9b",
@@ -284,7 +317,7 @@
       "displayName": "",
       "id": "fb28c",
       "name": "taxi05.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -299,18 +332,17 @@
     "imageMetas": [
       {
         "name": "taxi05Green.jpg",
-        "uri": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@f537c"
+        "uri": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@cc384"
       },
       {
-        "name": "taxi05Green",
-        "uri": "db://assets/model/cars/taxi/taxi05Green.jpg"
+        "name": "taxi05Green.jpg",
+        "uri": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@9496e"
       },
       {
         "name": "taxi05Light.png",
-        "uri": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@d9830"
+        "uri": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@ecbdb"
       }
     ],
-    "redirect": "dfb49ec2-7be2-4377-864b-c4f6d82cd561@fb28c",
     "assetFinder": {
       "meshes": [
         "dfb49ec2-7be2-4377-864b-c4f6d82cd561@f29e8",
@@ -336,6 +368,28 @@
         "dfb49ec2-7be2-4377-864b-c4f6d82cd561@fb28c"
       ]
     },
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

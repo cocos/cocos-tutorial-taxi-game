@@ -1,11 +1,11 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "156377e9-0a6b-469b-a7d1-a5a7606067f0",
   "files": [
-    ".png",
-    ".json"
+    ".json",
+    ".png"
   ],
   "subMetas": {
     "6c48a": {
@@ -14,7 +14,7 @@
       "displayName": "taxi06Light",
       "id": "6c48a",
       "name": "texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -29,13 +29,15 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "156377e9-0a6b-469b-a7d1-a5a7606067f0"
+        "imageUuidOrDatabaseUri": "156377e9-0a6b-469b-a7d1-a5a7606067f0",
+        "visible": false
       }
     }
   },
   "userData": {
     "type": "texture",
     "redirect": "156377e9-0a6b-469b-a7d1-a5a7606067f0@6c48a",
-    "hasAlpha": true
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

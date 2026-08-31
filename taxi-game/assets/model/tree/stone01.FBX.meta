@@ -1,12 +1,12 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "5f44bd4f-8f5e-4741-8eaa-991af25102fa",
   "files": [],
   "subMetas": {
     "50b92": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "5f44bd4f-8f5e-4741-8eaa-991af25102fa@50b92",
       "imported": true,
@@ -16,7 +16,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 128
       },
       "displayName": "",
       "id": "50b92",
@@ -31,12 +32,15 @@
       "ver": "1.0.3",
       "imported": true,
       "files": [
-        ".png",
-        ".json"
+        ".json",
+        ".png"
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       }
     },
     "d0e43": {
@@ -45,7 +49,7 @@
       "displayName": "",
       "id": "d0e43",
       "name": "stone01.texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -85,7 +89,7 @@
       "displayName": "",
       "id": "dea75",
       "name": "stone01.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -103,7 +107,6 @@
         "uri": "5f44bd4f-8f5e-4741-8eaa-991af25102fa@b643f"
       }
     ],
-    "redirect": "5f44bd4f-8f5e-4741-8eaa-991af25102fa@dea75",
     "assetFinder": {
       "meshes": [
         "5f44bd4f-8f5e-4741-8eaa-991af25102fa@50b92"
@@ -120,6 +123,28 @@
       ]
     },
     "dumpMaterials": false,
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

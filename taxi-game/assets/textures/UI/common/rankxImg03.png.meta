@@ -1,11 +1,11 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "409ebabd-a39b-4a5e-9512-cbf421fab3a7",
   "files": [
-    ".png",
-    ".json"
+    ".json",
+    ".png"
   ],
   "subMetas": {
     "6c48a": {
@@ -14,7 +14,7 @@
       "displayName": "rankxImg03",
       "id": "6c48a",
       "name": "texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -29,11 +29,12 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "409ebabd-a39b-4a5e-9512-cbf421fab3a7"
+        "imageUuidOrDatabaseUri": "409ebabd-a39b-4a5e-9512-cbf421fab3a7",
+        "visible": false
       }
     },
     "f9941": {
-      "ver": "1.0.9",
+      "ver": "1.0.12",
       "importer": "sprite-frame",
       "uuid": "409ebabd-a39b-4a5e-9512-cbf421fab3a7@f9941",
       "imported": true,
@@ -67,7 +68,65 @@
         "isUuid": true,
         "imageUuidOrDatabaseUri": "409ebabd-a39b-4a5e-9512-cbf421fab3a7@6c48a",
         "atlasUuid": "",
-        "packable": true
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -332.5,
+            -446.5,
+            0,
+            332.5,
+            -446.5,
+            0,
+            -332.5,
+            446.5,
+            0,
+            332.5,
+            446.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            0,
+            893,
+            665,
+            893,
+            0,
+            0,
+            665,
+            0
+          ],
+          "nuv": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0.9988814317673378,
+            1,
+            0.9988814317673378
+          ],
+          "minPos": [
+            -332.5,
+            -446.5,
+            0
+          ],
+          "maxPos": [
+            332.5,
+            446.5,
+            0
+          ]
+        }
       },
       "displayName": "rankxImg03",
       "id": "f9941",
@@ -76,7 +135,8 @@
   },
   "userData": {
     "type": "sprite-frame",
-    "redirect": "409ebabd-a39b-4a5e-9512-cbf421fab3a7@f9941",
-    "hasAlpha": true
+    "redirect": "409ebabd-a39b-4a5e-9512-cbf421fab3a7@6c48a",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

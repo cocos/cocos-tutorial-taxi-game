@@ -1,14 +1,15 @@
 [
   {
     "__type__": "cc.Prefab",
-    "_name": "",
+    "_name": "sign01",
     "_objFlags": 0,
     "_native": "",
     "data": {
       "__id__": 1
     },
     "optimizationPolicy": 0,
-    "asyncLoadAssets": false
+    "asyncLoadAssets": false,
+    "persistent": false
   },
   {
     "__type__": "cc.Node",
@@ -23,7 +24,7 @@
     "_active": true,
     "_components": [],
     "_prefab": {
-      "__id__": 8
+      "__id__": 9
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -68,7 +69,7 @@
     "_active": true,
     "_components": [],
     "_prefab": {
-      "__id__": 7
+      "__id__": 8
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -113,7 +114,7 @@
       }
     ],
     "_prefab": {
-      "__id__": 6
+      "__id__": 7
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -157,9 +158,7 @@
       }
     ],
     "_visFlags": 0,
-    "lightmapSettings": {
-      "__id__": 5
-    },
+    "lightmapSettings": null,
     "_mesh": {
       "__uuid__": "6d8e08f2-d296-4c5a-8b09-c8cac1dae51a@b8a2d"
     },
@@ -167,11 +166,14 @@
     "_enableMorph": true,
     "_id": "",
     "__prefab": {
-      "__id__": 9
+      "__id__": 6
+    },
+    "bakeSettings": {
+      "__id__": 5
     }
   },
   {
-    "__type__": "cc.ModelLightmapSettings",
+    "__type__": "cc.ModelBakeSettings",
     "texture": null,
     "uvParam": {
       "__type__": "cc.Vec4",
@@ -184,6 +186,10 @@
     "_castShadow": false,
     "_recieveShadow": false,
     "_lightmapSize": 64
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "2dadH2GxNG24y1dCzeL3MC"
   },
   {
     "__type__": "cc.PrefabInfo",
@@ -214,9 +220,5 @@
       "__id__": 0
     },
     "fileId": "70553a/ypH9K+gw6piIxYs"
-  },
-  {
-    "__type__": "cc.CompPrefabInfo",
-    "fileId": "2dadH2GxNG24y1dCzeL3MC"
   }
 ]

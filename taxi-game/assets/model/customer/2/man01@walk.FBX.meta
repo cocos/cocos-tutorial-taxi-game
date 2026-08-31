@@ -1,18 +1,19 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "b67d0ca0-77ea-4c36-bf55-9211584c367a",
-  "files": [],
+  "files": [
+    "__original-animation-0.bin"
+  ],
   "subMetas": {
     "7f3dc": {
-      "ver": "1.0.14",
+      "ver": "1.0.18",
       "importer": "gltf-animation",
       "uuid": "b67d0ca0-77ea-4c36-bf55-9211584c367a@7f3dc",
       "imported": true,
       "files": [
-        ".bin",
-        ".json"
+        ".bin"
       ],
       "subMetas": {},
       "userData": {
@@ -35,7 +36,7 @@
       "displayName": "",
       "id": "37ff8",
       "name": "man01@walk.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -58,12 +59,12 @@
             "name": "walk",
             "from": 0,
             "to": 0.6666666865348816,
-            "wrapMode": 2
+            "wrapMode": 2,
+            "previousId": "7f3dc"
           }
         ]
       }
     ],
-    "redirect": "b67d0ca0-77ea-4c36-bf55-9211584c367a@37ff8",
     "assetFinder": {
       "meshes": [],
       "skeletons": [],
@@ -73,6 +74,28 @@
         "b67d0ca0-77ea-4c36-bf55-9211584c367a@37ff8"
       ]
     },
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

@@ -1,12 +1,12 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "ff9c13bd-fc7e-4b8e-924f-74b14a74ea3c",
   "files": [],
   "subMetas": {
     "46540": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "ff9c13bd-fc7e-4b8e-924f-74b14a74ea3c@46540",
       "imported": true,
@@ -16,7 +16,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 588
       },
       "displayName": "",
       "id": "46540",
@@ -33,14 +34,17 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       },
       "displayName": "",
       "id": "2912a",
       "name": "truck01.jpg.image"
     },
     "a96a6": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "ff9c13bd-fc7e-4b8e-924f-74b14a74ea3c@a96a6",
       "imported": true,
@@ -85,7 +89,7 @@
       "displayName": "",
       "id": "aef53",
       "name": "truck01.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -103,7 +107,6 @@
         "uri": "ff9c13bd-fc7e-4b8e-924f-74b14a74ea3c@2912a"
       }
     ],
-    "redirect": "ff9c13bd-fc7e-4b8e-924f-74b14a74ea3c@aef53",
     "assetFinder": {
       "meshes": [
         "ff9c13bd-fc7e-4b8e-924f-74b14a74ea3c@46540"
@@ -120,6 +123,28 @@
       ]
     },
     "dumpMaterials": false,
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

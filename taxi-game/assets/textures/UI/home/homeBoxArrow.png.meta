@@ -1,11 +1,11 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "d4d9867b-aa36-49e2-a685-74278f9fc2cf",
   "files": [
-    ".png",
-    ".json"
+    ".json",
+    ".png"
   ],
   "subMetas": {
     "6c48a": {
@@ -14,7 +14,7 @@
       "displayName": "homeBoxArrow",
       "id": "6c48a",
       "name": "texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -29,11 +29,12 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "d4d9867b-aa36-49e2-a685-74278f9fc2cf"
+        "imageUuidOrDatabaseUri": "d4d9867b-aa36-49e2-a685-74278f9fc2cf",
+        "visible": false
       }
     },
     "f9941": {
-      "ver": "1.0.9",
+      "ver": "1.0.12",
       "importer": "sprite-frame",
       "uuid": "d4d9867b-aa36-49e2-a685-74278f9fc2cf@f9941",
       "imported": true,
@@ -67,7 +68,65 @@
         "isUuid": true,
         "imageUuidOrDatabaseUri": "d4d9867b-aa36-49e2-a685-74278f9fc2cf@6c48a",
         "atlasUuid": "",
-        "packable": true
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -123.5,
+            -35,
+            0,
+            123.5,
+            -35,
+            0,
+            -123.5,
+            35,
+            0,
+            123.5,
+            35,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            1,
+            70,
+            248,
+            70,
+            1,
+            0,
+            248,
+            0
+          ],
+          "nuv": [
+            0.004032258064516129,
+            0,
+            1,
+            0,
+            0.004032258064516129,
+            1,
+            1,
+            1
+          ],
+          "minPos": [
+            -123.5,
+            -35,
+            0
+          ],
+          "maxPos": [
+            123.5,
+            35,
+            0
+          ]
+        }
       },
       "displayName": "homeBoxArrow",
       "id": "f9941",
@@ -76,7 +135,8 @@
   },
   "userData": {
     "type": "sprite-frame",
-    "redirect": "d4d9867b-aa36-49e2-a685-74278f9fc2cf@f9941",
-    "hasAlpha": true
+    "redirect": "d4d9867b-aa36-49e2-a685-74278f9fc2cf@6c48a",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

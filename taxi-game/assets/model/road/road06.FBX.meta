@@ -1,12 +1,12 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "bd0f2c89-ba3e-4ca6-b244-548e1899427b",
   "files": [],
   "subMetas": {
     "44034": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "bd0f2c89-ba3e-4ca6-b244-548e1899427b@44034",
       "imported": true,
@@ -16,7 +16,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 117
       },
       "displayName": "",
       "id": "44034",
@@ -33,7 +34,10 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       },
       "displayName": "",
       "id": "3bd65",
@@ -50,14 +54,17 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 1
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       },
       "displayName": "",
       "id": "1b048",
       "name": "road01.jpg.image"
     },
     "4b8d7": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "bd0f2c89-ba3e-4ca6-b244-548e1899427b@4b8d7",
       "imported": true,
@@ -81,7 +88,7 @@
       "name": "贴图 #7.texture"
     },
     "442db": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "bd0f2c89-ba3e-4ca6-b244-548e1899427b@442db",
       "imported": true,
@@ -142,7 +149,7 @@
       "displayName": "",
       "id": "09beb",
       "name": "road06.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -164,7 +171,6 @@
         "uri": "bd0f2c89-ba3e-4ca6-b244-548e1899427b@1b048"
       }
     ],
-    "redirect": "bd0f2c89-ba3e-4ca6-b244-548e1899427b@09beb",
     "assetFinder": {
       "meshes": [
         "bd0f2c89-ba3e-4ca6-b244-548e1899427b@44034"
@@ -182,6 +188,28 @@
         "bd0f2c89-ba3e-4ca6-b244-548e1899427b@09beb"
       ]
     },
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

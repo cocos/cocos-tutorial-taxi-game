@@ -1,5 +1,5 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af",
@@ -19,11 +19,14 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       }
     },
     "050ef": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af@050ef",
       "imported": true,
@@ -33,14 +36,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 1812
       },
       "displayName": "",
       "id": "050ef",
       "name": "chuzu02.mesh"
     },
     "801a3": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af@801a3",
       "imported": true,
@@ -50,14 +54,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 1
+        "gltfIndex": 1,
+        "triangleCount": 40
       },
       "displayName": "",
       "id": "801a3",
       "name": "tyre4.mesh"
     },
     "8c383": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af@8c383",
       "imported": true,
@@ -67,14 +72,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 2
+        "gltfIndex": 2,
+        "triangleCount": 40
       },
       "displayName": "",
       "id": "8c383",
       "name": "tyre1.mesh"
     },
     "4166c": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af@4166c",
       "imported": true,
@@ -84,14 +90,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 3
+        "gltfIndex": 3,
+        "triangleCount": 40
       },
       "displayName": "",
       "id": "4166c",
       "name": "tyre2.mesh"
     },
     "6726b": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af@6726b",
       "imported": true,
@@ -101,14 +108,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 4
+        "gltfIndex": 4,
+        "triangleCount": 40
       },
       "displayName": "",
       "id": "6726b",
       "name": "tyre3.mesh"
     },
     "14b6a": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af@14b6a",
       "imported": true,
@@ -118,14 +126,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 5
+        "gltfIndex": 5,
+        "triangleCount": 32
       },
       "displayName": "",
       "id": "14b6a",
       "name": "light1.mesh"
     },
     "baf1c": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af@baf1c",
       "imported": true,
@@ -170,7 +179,7 @@
       "displayName": "",
       "id": "0f4b8",
       "name": "taxi01.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -188,7 +197,6 @@
         "uri": "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af@29226"
       }
     ],
-    "redirect": "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af@0f4b8",
     "assetFinder": {
       "meshes": [
         "b14e9a6e-2a1d-46b9-be38-5ef6a083e5af@050ef",
@@ -210,6 +218,28 @@
       ]
     },
     "dumpMaterials": false,
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

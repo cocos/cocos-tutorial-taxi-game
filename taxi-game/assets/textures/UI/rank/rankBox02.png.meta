@@ -1,15 +1,15 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "a636d1bd-885b-4011-ade5-f33469d3829f",
   "files": [
-    ".png",
-    ".json"
+    ".json",
+    ".png"
   ],
   "subMetas": {
     "6c48a": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "a636d1bd-885b-4011-ade5-f33469d3829f@6c48a",
       "imported": true,
@@ -26,7 +26,8 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "a636d1bd-885b-4011-ade5-f33469d3829f"
+        "imageUuidOrDatabaseUri": "a636d1bd-885b-4011-ade5-f33469d3829f",
+        "visible": false
       },
       "displayName": "rankBox02",
       "id": "6c48a",
@@ -36,6 +37,7 @@
   "userData": {
     "type": "texture",
     "redirect": "a636d1bd-885b-4011-ade5-f33469d3829f@6c48a",
-    "hasAlpha": true
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

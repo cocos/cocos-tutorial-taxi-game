@@ -1,4 +1,4 @@
-import { _decorator, Component, Node, loader, Prefab } from 'cc';
+import { _decorator, Component, Node, resources, Prefab } from 'cc';
 const { ccclass, property } = _decorator;
 
 @ccclass('ResUtil')
@@ -13,7 +13,7 @@ export class ResUtil {
             map += `10${level}`;
         }
 
-        loader.loadRes(map, null, (err: any, txtAsset: any)=>{
+        resources.load(map, (err: any, txtAsset: any)=>{
             if(err){
                 cb(err, txtAsset);
                 return;
@@ -36,6 +36,6 @@ export class ResUtil {
             arrUrls.push(`gameMap/${type}/${arrName[i]}`);
         }
 
-        loader.loadResArray(arrUrls, Prefab, progressCb, completeCb);
+        resources.load(arrUrls, Prefab, progressCb, completeCb);
     }
 }

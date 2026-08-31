@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "15ff01da-9947-4fb8-9012-b16da70e9d76",
@@ -9,7 +9,7 @@
   ],
   "subMetas": {
     "6c48a": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "15ff01da-9947-4fb8-9012-b16da70e9d76@6c48a",
       "imported": true,
@@ -26,7 +26,8 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "15ff01da-9947-4fb8-9012-b16da70e9d76"
+        "imageUuidOrDatabaseUri": "15ff01da-9947-4fb8-9012-b16da70e9d76",
+        "visible": false
       },
       "displayName": "truck02Blue",
       "id": "6c48a",
@@ -36,6 +37,7 @@
   "userData": {
     "type": "texture",
     "redirect": "15ff01da-9947-4fb8-9012-b16da70e9d76@6c48a",
-    "hasAlpha": false
+    "hasAlpha": false,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

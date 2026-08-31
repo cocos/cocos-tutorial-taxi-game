@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "71bc34fa-e208-4184-8974-01aa6acaa3ce",
@@ -14,7 +14,7 @@
       "displayName": "taxi04Red",
       "id": "6c48a",
       "name": "texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -29,13 +29,15 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "71bc34fa-e208-4184-8974-01aa6acaa3ce"
+        "imageUuidOrDatabaseUri": "71bc34fa-e208-4184-8974-01aa6acaa3ce",
+        "visible": false
       }
     }
   },
   "userData": {
     "type": "texture",
     "redirect": "71bc34fa-e208-4184-8974-01aa6acaa3ce@6c48a",
-    "hasAlpha": false
+    "hasAlpha": false,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

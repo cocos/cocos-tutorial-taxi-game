@@ -1,12 +1,11 @@
 {
-  "ver": "4.0.22",
+  "ver": "4.0.24",
   "importer": "typescript",
   "imported": true,
   "uuid": "84b11e0e-c232-4f7a-8381-866787c5fdfb",
   "files": [],
   "subMetas": {},
   "userData": {
-    "importAsPlugin": false,
     "moduleId": "project:///assets/script/game/EffectManager.js",
     "importerSettings": 4,
     "simulateGlobals": []

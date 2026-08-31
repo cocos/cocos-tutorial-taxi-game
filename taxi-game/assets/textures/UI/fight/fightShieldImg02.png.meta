@@ -1,11 +1,11 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "834191dd-3a06-42d9-a870-8515ccfbe641",
   "files": [
-    ".png",
-    ".json"
+    ".json",
+    ".png"
   ],
   "subMetas": {
     "6c48a": {
@@ -14,7 +14,7 @@
       "displayName": "fightShieldImg02",
       "id": "6c48a",
       "name": "texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -29,11 +29,12 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "834191dd-3a06-42d9-a870-8515ccfbe641"
+        "imageUuidOrDatabaseUri": "834191dd-3a06-42d9-a870-8515ccfbe641",
+        "visible": false
       }
     },
     "f9941": {
-      "ver": "1.0.9",
+      "ver": "1.0.12",
       "importer": "sprite-frame",
       "uuid": "834191dd-3a06-42d9-a870-8515ccfbe641@f9941",
       "imported": true,
@@ -67,7 +68,65 @@
         "isUuid": true,
         "imageUuidOrDatabaseUri": "834191dd-3a06-42d9-a870-8515ccfbe641@6c48a",
         "atlasUuid": "",
-        "packable": true
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -155,
+            -106.5,
+            0,
+            155,
+            -106.5,
+            0,
+            -155,
+            106.5,
+            0,
+            155,
+            106.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            1,
+            214,
+            311,
+            214,
+            1,
+            1,
+            311,
+            1
+          ],
+          "nuv": [
+            0.003205128205128205,
+            0.004651162790697674,
+            0.9967948717948718,
+            0.004651162790697674,
+            0.003205128205128205,
+            0.9953488372093023,
+            0.9967948717948718,
+            0.9953488372093023
+          ],
+          "minPos": [
+            -155,
+            -106.5,
+            0
+          ],
+          "maxPos": [
+            155,
+            106.5,
+            0
+          ]
+        }
       },
       "displayName": "fightShieldImg02",
       "id": "f9941",
@@ -76,7 +135,8 @@
   },
   "userData": {
     "type": "sprite-frame",
-    "redirect": "834191dd-3a06-42d9-a870-8515ccfbe641@f9941",
-    "hasAlpha": true
+    "redirect": "834191dd-3a06-42d9-a870-8515ccfbe641@6c48a",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

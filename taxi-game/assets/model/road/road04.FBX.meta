@@ -1,12 +1,12 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "ad9c4705-57dc-43b1-aed8-aa7089971767",
   "files": [],
   "subMetas": {
     "44034": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "ad9c4705-57dc-43b1-aed8-aa7089971767@44034",
       "imported": true,
@@ -16,7 +16,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 102
       },
       "displayName": "",
       "id": "44034",
@@ -33,14 +34,17 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       },
       "displayName": "",
       "id": "3bd65",
       "name": "road03.jpg.image"
     },
     "4b8d7": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "ad9c4705-57dc-43b1-aed8-aa7089971767@4b8d7",
       "imported": true,
@@ -85,7 +89,7 @@
       "displayName": "",
       "id": "11ef3",
       "name": "road04.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -103,7 +107,6 @@
         "uri": "ad9c4705-57dc-43b1-aed8-aa7089971767@3bd65"
       }
     ],
-    "redirect": "ad9c4705-57dc-43b1-aed8-aa7089971767@11ef3",
     "assetFinder": {
       "meshes": [
         "ad9c4705-57dc-43b1-aed8-aa7089971767@44034"
@@ -119,6 +122,28 @@
         "ad9c4705-57dc-43b1-aed8-aa7089971767@11ef3"
       ]
     },
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "30d06763-69dc-4b4a-9336-e9409e4b3c39",
@@ -9,7 +9,7 @@
   ],
   "subMetas": {
     "6c48a": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "30d06763-69dc-4b4a-9336-e9409e4b3c39@6c48a",
       "imported": true,
@@ -26,7 +26,8 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "30d06763-69dc-4b4a-9336-e9409e4b3c39"
+        "imageUuidOrDatabaseUri": "30d06763-69dc-4b4a-9336-e9409e4b3c39",
+        "visible": false
       },
       "displayName": "taxi02Gray",
       "id": "6c48a",
@@ -36,6 +37,7 @@
   "userData": {
     "type": "texture",
     "redirect": "30d06763-69dc-4b4a-9336-e9409e4b3c39@6c48a",
-    "hasAlpha": false
+    "hasAlpha": false,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

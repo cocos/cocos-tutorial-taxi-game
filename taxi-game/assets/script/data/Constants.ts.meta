@@ -1,12 +1,11 @@
 {
-  "ver": "4.0.22",
+  "ver": "4.0.24",
   "importer": "typescript",
   "imported": true,
   "uuid": "70a8ed1b-fb05-4c2d-a37e-728406632cca",
   "files": [],
   "subMetas": {},
   "userData": {
-    "importAsPlugin": false,
     "moduleId": "project:///assets/script/data/Constants.js",
     "importerSettings": 4,
     "simulateGlobals": []
