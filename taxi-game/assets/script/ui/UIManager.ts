@@ -1,4 +1,4 @@
-import { _decorator, Component, Node, find, loader, Prefab, instantiate } from "cc";
+import { _decorator, Component, Node, find, resources, Prefab, instantiate } from "cc";
 const { ccclass, property } = _decorator;
 
 interface PageActive{
@@ -29,7 +29,7 @@ export class UIManager {
         }
 
         const path = `ui/${name}`;
-        loader.loadRes(path, Prefab, (err, prefab) => {
+        resources.load(path, Prefab, (err, prefab) => {
             if (err) {
                 console.warn(err);
                 return;

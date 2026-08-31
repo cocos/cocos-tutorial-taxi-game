@@ -1,12 +1,11 @@
 {
-  "ver": "4.0.22",
+  "ver": "4.0.24",
   "importer": "typescript",
   "imported": true,
   "uuid": "3ab80e58-498b-4937-8687-643788feb584",
   "files": [],
   "subMetas": {},
   "userData": {
-    "importAsPlugin": false,
     "moduleId": "project:///assets/script/ui/LoadingUI.js",
     "importerSettings": 4,
     "simulateGlobals": []

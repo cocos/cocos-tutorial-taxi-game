@@ -1,5 +1,5 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "20bfef5f-e0c9-4b35-97e9-83ec17e736da",
@@ -22,7 +22,7 @@
       }
     },
     "f14ee": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "20bfef5f-e0c9-4b35-97e9-83ec17e736da@f14ee",
       "imported": true,
@@ -32,14 +32,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 1602
       },
       "displayName": "",
       "id": "f14ee",
       "name": "taxi03.mesh"
     },
     "14b6a": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "20bfef5f-e0c9-4b35-97e9-83ec17e736da@14b6a",
       "imported": true,
@@ -49,14 +50,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 1
+        "gltfIndex": 1,
+        "triangleCount": 16
       },
       "displayName": "",
       "id": "14b6a",
       "name": "light1.mesh"
     },
     "8c383": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "20bfef5f-e0c9-4b35-97e9-83ec17e736da@8c383",
       "imported": true,
@@ -66,14 +68,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 2
+        "gltfIndex": 2,
+        "triangleCount": 200
       },
       "displayName": "",
       "id": "8c383",
       "name": "tyre1.mesh"
     },
     "4166c": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "20bfef5f-e0c9-4b35-97e9-83ec17e736da@4166c",
       "imported": true,
@@ -83,14 +86,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 3
+        "gltfIndex": 3,
+        "triangleCount": 200
       },
       "displayName": "",
       "id": "4166c",
       "name": "tyre2.mesh"
     },
     "6726b": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "20bfef5f-e0c9-4b35-97e9-83ec17e736da@6726b",
       "imported": true,
@@ -100,14 +104,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 4
+        "gltfIndex": 4,
+        "triangleCount": 200
       },
       "displayName": "",
       "id": "6726b",
       "name": "tyre3.mesh"
     },
     "801a3": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "20bfef5f-e0c9-4b35-97e9-83ec17e736da@801a3",
       "imported": true,
@@ -117,7 +122,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 5
+        "gltfIndex": 5,
+        "triangleCount": 200
       },
       "displayName": "",
       "id": "801a3",
@@ -137,7 +143,10 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       }
     },
     "4b8d7": {
@@ -146,7 +155,7 @@
       "displayName": "",
       "id": "4b8d7",
       "name": "贴图 #7.texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -170,7 +179,7 @@
       "displayName": "",
       "id": "290e2",
       "name": "taxi03.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -188,7 +197,6 @@
         "uri": "20bfef5f-e0c9-4b35-97e9-83ec17e736da@46c59"
       }
     ],
-    "redirect": "20bfef5f-e0c9-4b35-97e9-83ec17e736da@290e2",
     "assetFinder": {
       "meshes": [
         "20bfef5f-e0c9-4b35-97e9-83ec17e736da@f14ee",
@@ -209,6 +217,28 @@
         "20bfef5f-e0c9-4b35-97e9-83ec17e736da@290e2"
       ]
     },
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

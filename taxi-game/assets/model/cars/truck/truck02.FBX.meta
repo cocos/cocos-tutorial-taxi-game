@@ -1,5 +1,5 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "c2857ca9-e016-4fae-ba6f-8f711458072c",
@@ -11,7 +11,7 @@
       "displayName": "",
       "id": "76763",
       "name": "truck02.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -22,7 +22,7 @@
       }
     },
     "5d0b5": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "c2857ca9-e016-4fae-ba6f-8f711458072c@5d0b5",
       "imported": true,
@@ -32,7 +32,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 2402
       },
       "displayName": "",
       "id": "5d0b5",
@@ -52,7 +53,10 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       }
     },
     "3a1cd": {
@@ -61,7 +65,7 @@
       "displayName": "",
       "id": "3a1cd",
       "name": "truck02Blue.texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -103,7 +107,6 @@
         "uri": "c2857ca9-e016-4fae-ba6f-8f711458072c@203a2"
       }
     ],
-    "redirect": "c2857ca9-e016-4fae-ba6f-8f711458072c@76763",
     "assetFinder": {
       "meshes": [
         "c2857ca9-e016-4fae-ba6f-8f711458072c@5d0b5"
@@ -120,6 +123,28 @@
       ]
     },
     "dumpMaterials": false,
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

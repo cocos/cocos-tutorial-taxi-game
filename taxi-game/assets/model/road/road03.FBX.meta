@@ -1,12 +1,12 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "648a88b7-d36e-452e-9b37-a7dd077f05dd",
   "files": [],
   "subMetas": {
     "40572": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "648a88b7-d36e-452e-9b37-a7dd077f05dd@40572",
       "imported": true,
@@ -16,14 +16,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 50
       },
       "displayName": "",
       "id": "40572",
       "name": "Box023.mesh"
     },
     "a8fa3": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "648a88b7-d36e-452e-9b37-a7dd077f05dd@a8fa3",
       "imported": true,
@@ -33,14 +34,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 1
+        "gltfIndex": 1,
+        "triangleCount": 30
       },
       "displayName": "",
       "id": "a8fa3",
       "name": "Box042.mesh"
     },
     "6eeec": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "648a88b7-d36e-452e-9b37-a7dd077f05dd@6eeec",
       "imported": true,
@@ -50,14 +52,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 2
+        "gltfIndex": 2,
+        "triangleCount": 30
       },
       "displayName": "",
       "id": "6eeec",
       "name": "Box043.mesh"
     },
     "c75d3": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "648a88b7-d36e-452e-9b37-a7dd077f05dd@c75d3",
       "imported": true,
@@ -67,14 +70,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 3
+        "gltfIndex": 3,
+        "triangleCount": 30
       },
       "displayName": "",
       "id": "c75d3",
       "name": "Box047.mesh"
     },
     "207a8": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "648a88b7-d36e-452e-9b37-a7dd077f05dd@207a8",
       "imported": true,
@@ -84,7 +88,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 4
+        "gltfIndex": 4,
+        "triangleCount": 30
       },
       "displayName": "",
       "id": "207a8",
@@ -101,7 +106,10 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       },
       "displayName": "",
       "id": "a9ca9",
@@ -118,14 +126,17 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 1
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       },
       "displayName": "",
       "id": "1b048",
       "name": "road01.jpg.image"
     },
     "eb794": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "648a88b7-d36e-452e-9b37-a7dd077f05dd@eb794",
       "imported": true,
@@ -149,7 +160,7 @@
       "name": "贴图 #5.texture"
     },
     "442db": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "648a88b7-d36e-452e-9b37-a7dd077f05dd@442db",
       "imported": true,
@@ -210,7 +221,7 @@
       "displayName": "",
       "id": "99a4a",
       "name": "road03.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -232,7 +243,6 @@
         "uri": "648a88b7-d36e-452e-9b37-a7dd077f05dd@1b048"
       }
     ],
-    "redirect": "648a88b7-d36e-452e-9b37-a7dd077f05dd@99a4a",
     "assetFinder": {
       "meshes": [
         "648a88b7-d36e-452e-9b37-a7dd077f05dd@40572",
@@ -254,6 +264,28 @@
         "648a88b7-d36e-452e-9b37-a7dd077f05dd@99a4a"
       ]
     },
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

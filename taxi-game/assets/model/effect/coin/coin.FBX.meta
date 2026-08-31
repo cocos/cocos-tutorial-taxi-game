@@ -1,12 +1,32 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "aee90582-839a-42e0-940a-1ba3faa31ae9",
   "files": [],
   "subMetas": {
+    "46193": {
+      "importer": "gltf-embeded-image",
+      "uuid": "aee90582-839a-42e0-940a-1ba3faa31ae9@46193",
+      "displayName": "",
+      "id": "46193",
+      "name": "coin.jpg.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
     "c6160": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "aee90582-839a-42e0-940a-1ba3faa31ae9@c6160",
       "imported": true,
@@ -16,31 +36,15 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 60
       },
       "displayName": "",
       "id": "c6160",
       "name": "Cylinder001.mesh"
     },
-    "df7df": {
-      "ver": "1.0.3",
-      "importer": "gltf-embeded-image",
-      "uuid": "aee90582-839a-42e0-940a-1ba3faa31ae9@df7df",
-      "imported": true,
-      "files": [
-        ".png",
-        ".json"
-      ],
-      "subMetas": {},
-      "userData": {
-        "gltfIndex": 0
-      },
-      "displayName": "",
-      "id": "df7df",
-      "name": "贴图 #1.image"
-    },
     "a96a6": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "aee90582-839a-42e0-940a-1ba3faa31ae9@a96a6",
       "imported": true,
@@ -57,7 +61,7 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "aee90582-839a-42e0-940a-1ba3faa31ae9@df7df"
+        "imageUuidOrDatabaseUri": "aee90582-839a-42e0-940a-1ba3faa31ae9@46193"
       },
       "displayName": "",
       "id": "a96a6",
@@ -85,7 +89,7 @@
       "displayName": "",
       "id": "8038b",
       "name": "coin.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -99,11 +103,10 @@
   "userData": {
     "imageMetas": [
       {
-        "name": "贴图 #1",
-        "uri": "aee90582-839a-42e0-940a-1ba3faa31ae9@df7df"
+        "name": "coin.jpg",
+        "uri": "aee90582-839a-42e0-940a-1ba3faa31ae9@46193"
       }
     ],
-    "redirect": "aee90582-839a-42e0-940a-1ba3faa31ae9@8038b",
     "assetFinder": {
       "meshes": [
         "aee90582-839a-42e0-940a-1ba3faa31ae9@c6160"
@@ -119,6 +122,28 @@
         "aee90582-839a-42e0-940a-1ba3faa31ae9@8038b"
       ]
     },
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

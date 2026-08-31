@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "ae8f13fc-c115-43b1-8069-c3fb916ee858",
@@ -9,7 +9,7 @@
   ],
   "subMetas": {
     "6c48a": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "ae8f13fc-c115-43b1-8069-c3fb916ee858@6c48a",
       "imported": true,
@@ -26,7 +26,8 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "ae8f13fc-c115-43b1-8069-c3fb916ee858"
+        "imageUuidOrDatabaseUri": "ae8f13fc-c115-43b1-8069-c3fb916ee858",
+        "visible": false
       },
       "displayName": "coin",
       "id": "6c48a",
@@ -36,6 +37,7 @@
   "userData": {
     "type": "texture",
     "redirect": "ae8f13fc-c115-43b1-8069-c3fb916ee858@6c48a",
-    "hasAlpha": false
+    "hasAlpha": false,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

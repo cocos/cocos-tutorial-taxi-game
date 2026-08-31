@@ -1,12 +1,14 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "14ea35e0-8945-43a0-82b1-9c6fc27a7863",
-  "files": [],
+  "files": [
+    "__original-animation-0.bin"
+  ],
   "subMetas": {
     "274e2": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "14ea35e0-8945-43a0-82b1-9c6fc27a7863@274e2",
       "imported": true,
@@ -16,20 +18,20 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 1048
       },
       "displayName": "",
       "id": "274e2",
       "name": "girl02.mesh"
     },
     "73b7f": {
-      "ver": "1.0.14",
+      "ver": "1.0.18",
       "importer": "gltf-animation",
       "uuid": "14ea35e0-8945-43a0-82b1-9c6fc27a7863@73b7f",
       "imported": true,
       "files": [
-        ".bin",
-        ".json"
+        ".bin"
       ],
       "subMetas": {},
       "userData": {
@@ -69,19 +71,22 @@
       "uuid": "14ea35e0-8945-43a0-82b1-9c6fc27a7863@88ed2",
       "imported": true,
       "files": [
-        ".png",
-        ".json"
+        ".json",
+        ".png"
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
       },
       "displayName": "",
       "id": "88ed2",
       "name": "girl02.png.image"
     },
     "59f96": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "14ea35e0-8945-43a0-82b1-9c6fc27a7863@59f96",
       "imported": true,
@@ -121,7 +126,7 @@
       "name": "Material #5.material"
     },
     "7b338": {
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "importer": "gltf-scene",
       "uuid": "14ea35e0-8945-43a0-82b1-9c6fc27a7863@7b338",
       "imported": true,
@@ -154,12 +159,12 @@
             "name": "Take 001",
             "from": 0,
             "to": 0.6666666865348816,
-            "wrapMode": 2
+            "wrapMode": 2,
+            "previousId": "73b7f"
           }
         ]
       }
     ],
-    "redirect": "14ea35e0-8945-43a0-82b1-9c6fc27a7863@7b338",
     "assetFinder": {
       "meshes": [
         "14ea35e0-8945-43a0-82b1-9c6fc27a7863@274e2"
@@ -177,6 +182,28 @@
         "14ea35e0-8945-43a0-82b1-9c6fc27a7863@7b338"
       ]
     },
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }

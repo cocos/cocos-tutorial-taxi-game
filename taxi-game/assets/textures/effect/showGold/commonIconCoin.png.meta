@@ -1,15 +1,15 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "cf59bed3-b722-4252-ab43-1e0cd0fd9279",
   "files": [
-    ".png",
-    ".json"
+    ".json",
+    ".png"
   ],
   "subMetas": {
     "6c48a": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "cf59bed3-b722-4252-ab43-1e0cd0fd9279@6c48a",
       "imported": true,
@@ -26,7 +26,8 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "cf59bed3-b722-4252-ab43-1e0cd0fd9279"
+        "imageUuidOrDatabaseUri": "cf59bed3-b722-4252-ab43-1e0cd0fd9279",
+        "visible": false
       },
       "displayName": "commonIconCoin",
       "id": "6c48a",
@@ -36,6 +37,7 @@
   "userData": {
     "type": "texture",
     "redirect": "cf59bed3-b722-4252-ab43-1e0cd0fd9279@6c48a",
-    "hasAlpha": true
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

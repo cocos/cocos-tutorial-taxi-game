@@ -1,4 +1,4 @@
-import { _decorator, Component, Node, ButtonComponent } from "cc";
+import { _decorator, Component, Node, Button } from "cc";
 import { AudioManager } from "../game/AudioManager";
 const { ccclass, property } = _decorator;
 
@@ -11,7 +11,7 @@ export class BtnAdapter extends Component {
     delayTime = 0;
 
     start () {
-        this.node.on(ButtonComponent.EventType.CLICK, this.click, this);
+        this.node.on(Button.EventType.CLICK, this.click, this);
     }
 
     click(){

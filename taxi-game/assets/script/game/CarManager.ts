@@ -1,4 +1,4 @@
-import { _decorator, Component, Node, loader, Prefab, Vec3, macro } from "cc";
+import { _decorator, Component, Node, resources, Prefab, Vec3, macro } from "cc";
 import { Car } from "./Car";
 import { RoadPoint } from "./RoadPoint";
 import { PoolManager } from "../data/PoolManager";
@@ -104,7 +104,7 @@ export class CarManager extends Component {
 
     private _createEnemy(road: RoadPoint, carID: string){
         const self = this;
-        loader.loadRes(`car/car${carID}`, Prefab, (err, prefab)=>{
+        resources.load(`car/car${carID}`, Prefab, (err, prefab)=>{
             if(err){
                 console.warn(err);
                 return;

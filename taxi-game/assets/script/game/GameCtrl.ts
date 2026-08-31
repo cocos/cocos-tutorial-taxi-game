@@ -1,4 +1,4 @@
-import { _decorator, Component, Node, Touch, EventTouch, Vec3, loader, JsonAsset, BoxCollider } from "cc";
+import { _decorator, Component, Node, Touch, EventTouch, Vec3, JsonAsset, BoxCollider } from "cc";
 import { MapManager } from "./MapManager";
 import { CarManager } from "./CarManager";
 import { AudioManager } from "./AudioManager";

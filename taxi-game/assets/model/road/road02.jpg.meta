@@ -1,5 +1,5 @@
 {
-  "ver": "1.0.21",
+  "ver": "1.0.27",
   "importer": "image",
   "imported": true,
   "uuid": "c1e6962a-7a19-46a1-a735-66baa9fde99f",
@@ -9,7 +9,7 @@
   ],
   "subMetas": {
     "6c48a": {
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "importer": "texture",
       "uuid": "c1e6962a-7a19-46a1-a735-66baa9fde99f@6c48a",
       "imported": true,
@@ -26,7 +26,8 @@
         "premultiplyAlpha": false,
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "c1e6962a-7a19-46a1-a735-66baa9fde99f"
+        "imageUuidOrDatabaseUri": "c1e6962a-7a19-46a1-a735-66baa9fde99f",
+        "visible": false
       },
       "displayName": "road02",
       "id": "6c48a",
@@ -36,6 +37,7 @@
   "userData": {
     "type": "texture",
     "redirect": "c1e6962a-7a19-46a1-a735-66baa9fde99f@6c48a",
-    "hasAlpha": false
+    "hasAlpha": false,
+    "fixAlphaTransparencyArtifacts": false
   }
 }

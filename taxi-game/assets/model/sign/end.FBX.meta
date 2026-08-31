@@ -1,5 +1,5 @@
 {
-  "ver": "2.0.13",
+  "ver": "2.3.14",
   "importer": "fbx",
   "imported": true,
   "uuid": "f42a6485-8323-429d-92a4-91f16dfc432b",
@@ -22,7 +22,7 @@
       }
     },
     "b8a2d": {
-      "ver": "1.1.0",
+      "ver": "1.1.1",
       "importer": "gltf-mesh",
       "uuid": "f42a6485-8323-429d-92a4-91f16dfc432b@b8a2d",
       "imported": true,
@@ -32,7 +32,8 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "triangleCount": 2
       },
       "displayName": "",
       "id": "b8a2d",
@@ -52,7 +53,10 @@
       ],
       "subMetas": {},
       "userData": {
-        "gltfIndex": 0
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
       }
     },
     "8762d": {
@@ -61,7 +65,7 @@
       "displayName": "",
       "id": "8762d",
       "name": "end.texture",
-      "ver": "1.0.21",
+      "ver": "1.0.22",
       "imported": true,
       "files": [
         ".json"
@@ -85,7 +89,7 @@
       "displayName": "",
       "id": "5eade",
       "name": "end.prefab",
-      "ver": "1.0.12",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
         ".json"
@@ -103,7 +107,6 @@
         "uri": "f42a6485-8323-429d-92a4-91f16dfc432b@b6c82"
       }
     ],
-    "redirect": "f42a6485-8323-429d-92a4-91f16dfc432b@5eade",
     "assetFinder": {
       "meshes": [
         "f42a6485-8323-429d-92a4-91f16dfc432b@b8a2d"
@@ -120,6 +123,28 @@
       ]
     },
     "dumpMaterials": false,
-    "legacyFbxImporter": true
+    "legacyFbxImporter": true,
+    "fbx": {
+      "smartMaterialEnabled": false,
+      "matchMeshNames": false
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
   }
 }
